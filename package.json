@@ -10,6 +10,26 @@
     "license": "MIT",
 
     "description": "Set Discord Name Styles from discord.js",
+    "keywords": [
+        "discord",
+        "discord.js",
+        "discord-bot",
+        "display-name",
+        "name-styles",
+        "typescript"
+    ],
+    "engines": {
+        "node": ">=18"
+    },
+    "sideEffects": false,
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/doughmination/discord.js-namestyles.git"
+    },
+    "homepage": "https://github.com/doughmination/discord.js-namestyles#readme",
+    "bugs": {
+        "url": "https://github.com/doughmination/discord.js-namestyles/issues"
+    },
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
 
@@ -18,6 +38,11 @@
             "types": "./dist/index.d.ts",
             "import": "./dist/index.js"
         }
+    },
+
+    "funding": {
+        "type": "github",
+        "url": "https://github.com/sponsors/doughmination"
     },
 
     "files": [

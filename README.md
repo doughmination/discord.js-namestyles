@@ -1,5 +1,10 @@
 # discord.js-namestyles
 
+This is an independent community project. It is not affiliated with or endorsed
+by Discord or the discord.js project.
+
+Browse the [documentation site](docs/).
+
 Discord stores Name Styles on a member's profile in each server. discord.js
 doesn't have a helper for those fields, so this package adds two small ones that
 use the REST client you already have.
@@ -97,3 +102,8 @@ but they aren't part of Discord's stable public bot API and may change.
 
 The API reference is inconsistent about color counts, so Discord remains the
 final authority on whether a particular request is accepted.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and contribution
+guidelines. Participation is covered by the [Code of Conduct](CODE_OF_CONDUCT.md).
