@@ -1,0 +1,42 @@
+{
+    "name": "discord.js-namestyles",
+    "type": "module",
+    "version": "1.0.0",
+    "author": {
+        "name": "Clove Twilight",
+        "email": "clove@doughmination.gay",
+        "url": "https://doughmination.gay"
+    },
+    "license": "MIT",
+
+    "description": "Set Discord Name Styles from discord.js",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+
+    "scripts": {
+        "build": "tsc --project tsconfig.build.json",
+        "typecheck": "tsc --noEmit"
+    },
+
+    "devDependencies": {
+        "discord.js": "^14.28.1",
+        "typescript": "^7.0.2"
+    },
+
+    "peerDependencies": {
+        "discord.js": "^14.28.1"
+    }
+}

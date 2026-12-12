@@ -1,0 +1,11 @@
+[terminal]
+color: tritanopia
+
+[formatting]
+filePathHeader: true
+indentSize: 4
+newLineSize: 2
+
+[cases]
+functions: camelCase
+variables: camelCase
